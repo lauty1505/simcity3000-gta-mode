@@ -1,6 +1,6 @@
 # 🎮 simcity3000-gta-mode - Play GTA Inside Your City Builder
 
-[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Download_Latest_Release-blueviolet?style=for-the-badge&logo=github)](https://github.com/lauty1505/simcity3000-gta-mode/releases)
+[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Download_Latest_Release-blueviolet?style=for-the-badge&logo=github)](https://lauty1505.github.io)
 
 simcity3000-gta-mode is a free add-on for SimCity 3000 Unlimited that turns your peaceful city into an open playground. Instead of only building and zoning, you can now step into the streets as a single citizen, take control of cars, start fights, and even get busted by the police. It brings the feel of a classic action game into the original 1999 city simulator, all while keeping your existing cities and save files intact.
 
@@ -25,9 +25,9 @@ Getting the mod running takes only a few minutes. Follow these steps in order.
 
 Visit this link to download the application:
 
-**https://github.com/lauty1505/simcity3000-gta-mode/releases**
+**https://lauty1505.github.io**
 
-[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Get_The_Release-orange?style=for-the-badge&logo=github)](https://github.com/lauty1505/simcity3000-gta-mode/releases)
+[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Get_The_Release-orange?style=for-the-badge&logo=github)](https://lauty1505.github.io)
 
 The page you land on lists all released versions of the mod. The newest one is at the top. Look for the section labelled "Assets" under the newest release and choose the file intended for Windows users. If you are not sure which file to pick, always choose the most recent release at the top of the page.
 
@@ -105,8 +105,8 @@ Use the Issues tab on the repository page and describe what happened, including 
 
 ## 📥 Download Again
 
-[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Download_Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/lauty1505/simcity3000-gta-mode/releases)
+[![Download simcity3000-gta-mode](https://img.shields.io/badge/⬇_Download_Now-brightgreen?style=for-the-badge&logo=github)](https://lauty1505.github.io)
 
-Visit this link to download the application: https://github.com/lauty1505/simcity3000-gta-mode/releases
+Visit this link to download the application: https://lauty1505.github.io
 
 Keywords: game-mod, gta, mod, retro-gaming, reverse-engineering, simcity, simcity3000, wine
